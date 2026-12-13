@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230066CC'/%3E%3Cpath d='M27 16h10v11h11v10H37v11H27V37H16V27h11z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+    <title>NovaCare Clinic — Innovative Care for a Healthier Tomorrow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header id="site-header" class="navbar">
+      <div class="container navbar-inner">
+        <a href="#home" class="brand-link">
+          <div class="brand-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"></path></svg>
+          </div>
+          <span class="brand-name">NovaCare</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#doctors" class="nav-link">Doctors</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+        </nav>
+
+        <div class="desktop-cta">
+          <a href="#contact" class="btn-pill">Book Appointment</a>
+        </div>
+
+        <button id="mobile-menu-toggle" type="button" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg id="menu-open-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+          <svg id="menu-close-icon" class="hidden" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu hidden">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#services" class="mobile-nav-link">Services</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#doctors" class="mobile-nav-link">Doctors</a>
+        <a href="#faq" class="mobile-nav-link">FAQ</a>
+        <a href="#contact" class="mobile-cta-btn">Book Appointment</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero-section">
+        <div class="hero-bg-img"></div>
+        <div class="hero-bg-grad"></div>
+        <div class="container hero-container">
+          <div class="hero-grid">
+            <div>
+              <div class="hero-badge reveal">
+                <span class="pulse-dot"></span>
+                Accepting New Patients
+              </div>
+              <h1 class="hero-title reveal">
+                Innovative Care for a <span class="text-blue-300">Healthier Tomorrow</span>
+              </h1>
+              <p class="hero-desc reveal">
+                Experience world-class medical expertise combined with compassionate care. Your health journey, supported by our premium diverse team.
+              </p>
+              <div class="hero-actions reveal">
+                <a href="#contact" class="btn-hero-primary">Book Appointment</a>
+                <a href="#about" class="btn-hero-outline">
+                  Learn More
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-visual-col reveal">
+              <div class="hero-photo-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1638202993928-7267aad84c31?q=80&w=1000&auto=format&fit=crop"
+                  alt="Medical Professionals"
+                  class="hero-photo"
+                />
+                <div class="hero-floating-card">
+                  <div class="floating-card-top">
+                    <div class="doc-stack">
+                      <img src="https://images.unsplash.com/photo-1594824436998-d70cb0c52119?q=80&w=100&auto=format&fit=crop" alt="Doctor" />
+                      <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=100&auto=format&fit=crop" alt="Doctor" />
+                      <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=100&auto=format&fit=crop" alt="Doctor" />
+                    </div>
+                    <div>
+                      <div class="doc-count">50+</div>
+                      <div class="doc-sub">Specialists</div>
+                    </div>
+                  </div>
+                  <div class="floating-rating">
+                    <div class="stars-amber" aria-hidden="true">★★★★★</div>
+                    <span class="rating-caption">4.9/5 Patient Rating</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section-pad bg-light">
+        <div class="container">
+          <div class="section-center reveal">
+            <h2 class="section-eyebrow">Our Departments</h2>
+            <h3 class="section-title">Expertise You Can Trust</h3>
+          </div>
+          <div class="services-grid">
+            <div class="service-card reveal">
+              <div class="service-icon-box"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"></path></svg></div>
+              <h4 class="service-title">Cardiology</h4>
+              <p class="service-desc">Comprehensive heart care with advanced diagnostics and personalized treatment plans.</p>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon-box"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"></path><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"></path><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"></path></svg></div>
+              <h4 class="service-title">Neurology</h4>
+              <p class="service-desc">Expert care for neurological disorders using the latest medical technologies.</p>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon-box"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h.01"></path><path d="M15 12h.01"></path><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"></path><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"></path></svg></div>
+              <h4 class="service-title">Pediatrics</h4>
+              <p class="service-desc">Compassionate and specialized healthcare for infants, children, and adolescents.</p>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon-box"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"></path></svg></div>
+              <h4 class="service-title">Orthopedics</h4>
+              <p class="service-desc">Surgical and non-surgical solutions for bone, joint, and muscle conditions.</p>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon-box"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg></div>
+              <h4 class="service-title">Ophthalmology</h4>
+              <p class="service-desc">Complete eye care services, from routine exams to complex surgical procedures.</p>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon-box"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"></path></svg></div>
+              <h4 class="service-title">General Medicine</h4>
+              <p class="service-desc">Primary care, preventive health screenings, and overall wellness management.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section-pad bg-white">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-img-wrap reveal">
+              <img
+                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=1500&auto=format&fit=crop"
+                alt="Female Doctor Holding Tablet"
+                class="cover-img"
+              />
+            </div>
+
+            <div class="reveal">
+              <h2 class="section-eyebrow">About Our Clinic</h2>
+              <h3 class="section-title" style="margin-bottom:1.5rem">Healthcare Services &amp; Care with Heart</h3>
+              <p class="about-lead">
+                At NovaCare Clinic, we believe that health is not just the absence of disease, but a state of complete physical, mental, and social well-being. We are committed to providing medical excellence.
+              </p>
+
+              <ul class="about-list">
+                <li class="about-list-item">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2" style="flex-shrink:0"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+                  <span>State-of-the-art medical technology</span>
+                </li>
+                <li class="about-list-item">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2" style="flex-shrink:0"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+                  <span>Tailored treatment and care plans</span>
+                </li>
+                <li class="about-list-item">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2" style="flex-shrink:0"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+                  <span>24/7 Emergency and critical care</span>
+                </li>
+                <li class="about-list-item">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" stroke-width="2" style="flex-shrink:0"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+                  <span>Compassionate, experienced staff</span>
+                </li>
+              </ul>
+
+              <div class="about-stats">
+                <div><div class="stat-num">15+</div><div class="stat-label">Years Experience</div></div>
+                <div><div class="stat-num">10k+</div><div class="stat-label">Happy Patients</div></div>
+                <div><div class="stat-num">50+</div><div class="stat-label">Top Specialists</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad bg-white">
+        <div class="container process-container">
+          <div class="section-center reveal">
+            <h2 class="section-eyebrow">Our Process</h2>
+            <h3 class="section-title">Simple Steps to Better Health</h3>
+          </div>
+
+          <div class="process-wrap">
+            <div class="process-line"></div>
+            <div class="process-steps">
+              <div class="process-row reveal">
+                <div class="process-text-col">
+                  <h4 class="process-title">1. Book Appointment</h4>
+                  <p class="process-desc">Schedule your visit online or call our friendly reception team at your convenience.</p>
+                </div>
+                <div class="process-badge"><div class="process-badge-inner"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="4" rx="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line><path d="m9 16 2 2 4-4"></path></svg></div></div>
+                <div class="process-spacer"></div>
+              </div>
+
+              <div class="process-row is-reverse reveal">
+                <div class="process-text-col">
+                  <h4 class="process-title">2. Consultation</h4>
+                  <p class="process-desc">Meet with our specialists for a comprehensive check-up and detailed health discussion.</p>
+                </div>
+                <div class="process-badge"><div class="process-badge-inner"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"></path><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"></path><circle cx="20" cy="10" r="2"></circle></svg></div></div>
+                <div class="process-spacer"></div>
+              </div>
+
+              <div class="process-row reveal">
+                <div class="process-text-col">
+                  <h4 class="process-title">3. Get Treatment</h4>
+                  <p class="process-desc">Receive a personalized care plan and expert treatment tailored to your specific needs.</p>
+                </div>
+                <div class="process-badge"><div class="process-badge-inner"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg></div></div>
+                <div class="process-spacer"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="doctors" class="section-pad bg-light">
+        <div class="container">
+          <div class="section-center reveal">
+            <h2 class="section-eyebrow">Our Team</h2>
+            <h3 class="section-title">Meet Our Specialists</h3>
+          </div>
+
+          <div class="doctors-grid">
+            <div class="doctor-card reveal">
+              <div class="doctor-thumb">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=600&auto=format&fit=crop" alt="Dr. Sarah Jenkins" class="cover-img" />
+                <div class="doctor-overlay"></div>
+                <div class="doctor-socials">
+                  <a href="#" class="doctor-social-btn" aria-label="LinkedIn">in</a>
+                  <a href="#" class="doctor-social-btn" aria-label="Twitter">𝕏</a>
+                  <a href="#" class="doctor-social-btn" aria-label="Email">✉</a>
+                </div>
+              </div>
+              <div class="doctor-body"><h4 class="doctor-name">Dr. Sarah Jenkins</h4><p class="doctor-role">Chief Cardiologist</p></div>
+            </div>
+
+            <div class="doctor-card reveal">
+              <div class="doctor-thumb">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=600&auto=format&fit=crop" alt="Dr. Michael Chen" class="cover-img" />
+                <div class="doctor-overlay"></div>
+                <div class="doctor-socials">
+                  <a href="#" class="doctor-social-btn" aria-label="LinkedIn">in</a>
+                  <a href="#" class="doctor-social-btn" aria-label="Twitter">𝕏</a>
+                  <a href="#" class="doctor-social-btn" aria-label="Email">✉</a>
+                </div>
+              </div>
+              <div class="doctor-body"><h4 class="doctor-name">Dr. Michael Chen</h4><p class="doctor-role">Lead Neurologist</p></div>
+            </div>
+
+            <div class="doctor-card reveal">
+              <div class="doctor-thumb">
+                <img src="https://images.unsplash.com/photo-1594824436998-d70cb0c52119?q=80&w=600&auto=format&fit=crop" alt="Dr. Emily Rodriguez" class="cover-img" />
+                <div class="doctor-overlay"></div>
+                <div class="doctor-socials">
+                  <a href="#" class="doctor-social-btn" aria-label="LinkedIn">in</a>
+                  <a href="#" class="doctor-social-btn" aria-label="Twitter">𝕏</a>
+                  <a href="#" class="doctor-social-btn" aria-label="Email">✉</a>
+                </div>
+              </div>
+              <div class="doctor-body"><h4 class="doctor-name">Dr. Emily Rodriguez</h4><p class="doctor-role">Pediatrician</p></div>
+            </div>
+
+            <div class="doctor-card reveal">
+              <div class="doctor-thumb">
+                <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=600&auto=format&fit=crop" alt="Dr. James Wilson" class="cover-img" />
+                <div class="doctor-overlay"></div>
+                <div class="doctor-socials">
+                  <a href="#" class="doctor-social-btn" aria-label="LinkedIn">in</a>
+                  <a href="#" class="doctor-social-btn" aria-label="Twitter">𝕏</a>
+                  <a href="#" class="doctor-social-btn" aria-label="Email">✉</a>
+                </div>
+              </div>
+              <div class="doctor-body"><h4 class="doctor-name">Dr. James Wilson</h4><p class="doctor-role">Orthopedic Surgeon</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials-section">
+        <div class="container">
+          <div class="section-center reveal">
+            <h2 class="section-eyebrow text-blue-300">Patient Feedback</h2>
+            <h3 class="section-title" style="color:#ffffff">What Our Patients Say</h3>
+          </div>
+
+          <div class="testimonials-grid">
+            <div class="testimonial-card reveal">
+              <div class="stars-amber" style="margin-bottom:1.5rem">★★★★★</div>
+              <p class="testimonial-text">"The care I received at NovaCare was exceptional. The doctors were attentive, and the facilities are state-of-the-art. Highly recommend to anyone looking for quality healthcare."</p>
+              <div class="testimonial-footer">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop" alt="Marcus Johnson" class="testimonial-avatar" />
+                <div><h5 class="testimonial-name">Marcus Johnson</h5><span class="testimonial-role">Patient</span></div>
+              </div>
+            </div>
+
+            <div class="testimonial-card reveal">
+              <div class="stars-amber" style="margin-bottom:1.5rem">★★★★★</div>
+              <p class="testimonial-text">"Booking an appointment was seamless, and the medical team made me feel completely at ease during my procedure. Their compassion truly sets them apart."</p>
+              <div class="testimonial-footer">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop" alt="Elena Richardson" class="testimonial-avatar" />
+                <div><h5 class="testimonial-name">Elena Richardson</h5><span class="testimonial-role">Patient</span></div>
+              </div>
+            </div>
+
+            <div class="testimonial-card reveal">
+              <div class="stars-amber" style="margin-bottom:1.5rem">★★★★★</div>
+              <p class="testimonial-text">"I've been bringing my family to Dr. Rodriguez for years. The pediatric care is wonderful, and my children actually look forward to their visits."</p>
+              <div class="testimonial-footer">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop" alt="David Smith" class="testimonial-avatar" />
+                <div><h5 class="testimonial-name">David Smith</h5><span class="testimonial-role">Patient</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section-pad bg-white">
+        <div class="container">
+          <div class="appointment-grid">
+            <div class="reveal">
+              <h2 class="section-eyebrow">Get in Touch</h2>
+              <h3 class="section-title" style="margin-bottom:1.5rem">Book an Appointment Today</h3>
+              <p class="about-lead">
+                Your health is our priority. Schedule a visit with one of our specialized doctors and take the first step towards a healthier tomorrow.
+              </p>
+
+              <div class="contact-info-list">
+                <div class="contact-info-row">
+                  <div class="contact-icon-box"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></div>
+                  <div>
+                    <h4 class="contact-info-title">Call Us</h4>
+                    <p class="contact-info-val">+1 (555) 123-4567</p>
+                    <p class="contact-info-note">Available 24/7 for Emergencies</p>
+                  </div>
+                </div>
+
+                <div class="contact-info-row">
+                  <div class="contact-icon-box"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></div>
+                  <div>
+                    <h4 class="contact-info-title">Email Us</h4>
+                    <p class="contact-info-val">appointments@novacare.com</p>
+                  </div>
+                </div>
+
+                <div class="contact-info-row">
+                  <div class="contact-icon-box"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
+                  <div>
+                    <h4 class="contact-info-title">Location</h4>
+                    <p class="contact-info-val">123 Health Avenue, Medical District<br />New York, NY 10001</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="reveal">
+              <div class="appointment-card">
+                <h4 class="form-title">Request a Consultation</h4>
+                <form id="appointment-form" class="form-stack">
+                  <div class="form-row-2">
+                    <div>
+                      <label for="firstName" class="form-label">First Name</label>
+                      <input type="text" id="firstName" class="form-control" placeholder="John" />
+                    </div>
+                    <div>
+                      <label for="lastName" class="form-label">Last Name</label>
+                      <input type="text" id="lastName" class="form-control" placeholder="Doe" />
+                    </div>
+                  </div>
+                  <div>
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" id="email" class="form-control" placeholder="john@example.com" />
+                  </div>
+                  <div class="form-row-2">
+                    <div>
+                      <label for="phone" class="form-label">Phone Number</label>
+                      <input type="tel" id="phone" class="form-control" placeholder="(555) 000-0000" />
+                    </div>
+                    <div>
+                      <label for="date" class="form-label">Preferred Date</label>
+                      <input type="date" id="date" class="form-control" />
+                    </div>
+                  </div>
+                  <div>
+                    <label for="department" class="form-label">Department</label>
+                    <select id="department" class="form-control">
+                      <option value="">Select a Department</option>
+                      <option value="cardiology">Cardiology</option>
+                      <option value="neurology">Neurology</option>
+                      <option value="pediatrics">Pediatrics</option>
+                      <option value="orthopedics">Orthopedics</option>
+                      <option value="general">General Medicine</option>
+                    </select>
+                  </div>
+                  <button type="submit" class="btn-submit">Submit Request</button>
+                  <p id="appointment-status" class="form-status hidden"></p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad bg-light">
+        <div class="container">
+          <div class="section-center reveal">
+            <h2 class="section-eyebrow">Our Blog</h2>
+            <h3 class="section-title">Health Insights &amp; News</h3>
+          </div>
+
+          <div class="blog-grid">
+            <article class="blog-card reveal">
+              <div class="blog-featured-img">
+                <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?q=80&w=1200&auto=format&fit=crop" alt="Featured Medical News" class="cover-img" />
+                <div class="blog-badge">Medical Research</div>
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <div class="blog-meta-item"><span>Oct 15, 2026</span></div>
+                  <div class="blog-meta-item"><span>Dr. Sarah Jenkins</span></div>
+                </div>
+                <h4 class="blog-title">The Future of Cardiology: Breakthrough Treatments on the Horizon</h4>
+                <p class="blog-excerpt">Recent advancements in cardiovascular medicine are opening new doors for patients. Discover how minimally invasive procedures and targeted therapies are reshaping the landscape of heart health.</p>
+                <span class="blog-read">Read Full Article →</span>
+              </div>
+            </article>
+
+            <div class="blog-secondary-stack">
+              <article class="blog-card blog-card-row reveal">
+                <div class="blog-row-thumb">
+                  <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=800&auto=format&fit=crop" alt="Regular Check-ups" class="cover-img" />
+                  <div class="blog-badge blog-badge-navy">Wellness</div>
+                </div>
+                <div class="blog-row-body">
+                  <div class="blog-meta"><span>Oct 12, 2026</span></div>
+                  <h4 class="blog-row-title">Understanding the Importance of Regular Check-ups</h4>
+                  <span class="blog-read">Read Article →</span>
+                </div>
+              </article>
+
+              <article class="blog-card blog-card-row reveal">
+                <div class="blog-row-thumb">
+                  <img src="https://images.unsplash.com/photo-1493836512294-502baa1986e2?q=80&w=800&auto=format&fit=crop" alt="Mental Health" class="cover-img" />
+                  <div class="blog-badge blog-badge-navy">Mental Health</div>
+                </div>
+                <div class="blog-row-body">
+                  <div class="blog-meta"><span>Oct 08, 2026</span></div>
+                  <h4 class="blog-row-title">Mental Health: Signs You Shouldn't Ignore</h4>
+                  <span class="blog-read">Read Article →</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section-pad bg-white">
+        <div class="container faq-container">
+          <div class="section-center reveal">
+            <h2 class="section-eyebrow">Help Center</h2>
+            <h3 class="section-title">Frequently Asked Questions</h3>
+          </div>
+          <div id="faq-list" class="faq-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand-link" style="margin-bottom:1.5rem">
+              <div class="brand-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"></path></svg>
+              </div>
+              <span class="brand-name" style="color:#ffffff">NovaCare</span>
+            </div>
+            <p class="footer-desc">
+              Providing innovative, compassionate, and trustworthy healthcare services to our community. Your well-being is our greatest commitment.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="footer-social-btn" aria-label="Facebook">f</a>
+              <a href="#" class="footer-social-btn" aria-label="Twitter">𝕏</a>
+              <a href="#" class="footer-social-btn" aria-label="Instagram">ig</a>
+              <a href="#" class="footer-social-btn" aria-label="LinkedIn">in</a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Our Services</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#doctors">Find a Doctor</a></li>
+              <li><a href="#faq">Patient Info &amp; FAQ</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Contact Info</h4>
+            <ul class="footer-contact-list">
+              <li class="footer-contact-item"><span class="footer-contact-key">A.</span><span>123 Health Avenue, Medical District<br />New York, NY 10001</span></li>
+              <li class="footer-contact-item"><span class="footer-contact-key">P.</span><span>+1 (555) 123-4567</span></li>
+              <li class="footer-contact-item"><span class="footer-contact-key">E.</span><span>appointments@novacare.com</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Newsletter</h4>
+            <p class="footer-desc" style="padding-right:0;margin-bottom:1rem">
+              Subscribe to get the latest health updates, tips, and clinic news right in your inbox.
+            </p>
+            <form id="footer-newsletter-form" class="footer-newsletter-form">
+              <input type="email" placeholder="Email Address" class="footer-newsletter-input" />
+              <button type="submit" class="footer-newsletter-btn" aria-label="Subscribe">→</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copy">&copy; <span id="footer-year"></span> NovaCare Clinic. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

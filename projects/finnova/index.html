@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B2385'/%3E%3Cpath d='M12 34h10l6-16 8 32 6-16h10' fill='none' stroke='%23FFFFFF' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <title>FinNova — Banking without boundaries</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app-wrap">
+      <!-- Navbar -->
+      <header class="navbar">
+        <div class="container">
+          <div class="navbar-inner">
+            <div class="brand-wrap">
+              <div class="brand-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"></path></svg>
+              </div>
+              <span class="brand-text">FinNova</span>
+            </div>
+
+            <nav class="desktop-nav" aria-label="Primary Navigation">
+              <a href="#features" class="nav-item">Features<span class="nav-line"></span></a>
+              <a href="#how-it-works" class="nav-item">How it works<span class="nav-line"></span></a>
+              <a href="#reviews" class="nav-item">Reviews<span class="nav-line"></span></a>
+              <a href="#resources" class="nav-item">Resources<span class="nav-line"></span></a>
+            </nav>
+
+            <div class="desktop-cta">
+              <button type="button" class="btn btn-primary btn-nav">Open Account</button>
+            </div>
+
+            <div class="mobile-toggle-wrap">
+              <button id="mobile-menu-btn" type="button" class="mobile-toggle-btn" aria-label="Toggle menu" aria-expanded="false">
+                <svg id="menu-open-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+                <svg id="menu-close-icon" class="hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="mobile-menu" class="mobile-drawer hidden">
+          <div class="mobile-drawer-inner">
+            <a href="#features" class="mobile-link">Features</a>
+            <a href="#how-it-works" class="mobile-link">How it works</a>
+            <a href="#reviews" class="mobile-link">Reviews</a>
+            <a href="#resources" class="mobile-link">Resources</a>
+            <div class="mobile-drawer-cta">
+              <button type="button" class="btn btn-primary btn-full">Open Account</button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <!-- Hero -->
+        <section class="hero-section container">
+          <div class="hero-grid">
+            <div class="hero-left">
+              <div class="reveal">
+                <div class="hero-badge">
+                  <span class="hero-badge-dot"></span>
+                  New: Zero fees on international transfers
+                </div>
+              </div>
+
+              <div class="reveal" style="transition-delay:100ms">
+                <h1 class="hero-title">
+                  Banking without <br class="lg-br" /> boundaries.
+                </h1>
+              </div>
+
+              <div class="reveal" style="transition-delay:200ms">
+                <p class="hero-desc">
+                  Manage your global finances securely and seamlessly. Experience borderless accounts designed for the modern digital native.
+                </p>
+              </div>
+
+              <div class="reveal hero-actions" style="transition-delay:300ms">
+                <button type="button" class="btn btn-primary btn-hero">Get started</button>
+                <a href="#how-it-works" class="hero-learn-link">
+                  Learn more
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+              </div>
+
+              <div class="reveal hero-social-proof" style="transition-delay:400ms">
+                <div class="avatar-stack">
+                  <div class="avatar-ring"><img src="https://i.pravatar.cc/100?img=11" alt="User 1" class="cover-img" /></div>
+                  <div class="avatar-ring"><img src="https://i.pravatar.cc/100?img=12" alt="User 2" class="cover-img" /></div>
+                  <div class="avatar-ring"><img src="https://i.pravatar.cc/100?img=13" alt="User 3" class="cover-img" /></div>
+                  <div class="avatar-ring"><img src="https://i.pravatar.cc/100?img=14" alt="User 4" class="cover-img" /></div>
+                </div>
+                <div class="rating-meta">
+                  <div class="stars-row" aria-hidden="true">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                  </div>
+                  <span class="rating-text">5.0 ★ rating from 10k+ users</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-right reveal" style="transition-delay:200ms">
+              <div class="hero-card-glow"></div>
+              <div class="hero-card-bg">
+                <div class="hero-bg-icon" aria-hidden="true">
+                  <svg width="256" height="256" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="transform:rotate(45deg)"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg>
+                </div>
+              </div>
+
+              <div class="hero-app-card">
+                <div class="app-card-header">
+                  <div>
+                    <p class="app-card-label">Total Balance</p>
+                    <h3 class="app-card-balance">$24,500.00</h3>
+                  </div>
+                  <div class="app-card-avatar">
+                    <img src="https://i.pravatar.cc/150?img=33" alt="Profile" class="avatar-inner-img" />
+                  </div>
+                </div>
+
+                <div class="app-card-body">
+                  <div class="credit-card">
+                    <div class="credit-card-circle"></div>
+                    <p class="credit-card-tier">FinNova Premium</p>
+                    <p class="credit-card-num">**** 4920</p>
+                    <div class="credit-card-footer">
+                      <div>
+                        <p class="credit-card-holder-label">Card Holder</p>
+                        <p class="credit-card-holder-name">Alex Morgan</p>
+                      </div>
+                      <div class="mc-circles">
+                        <div class="mc-red"></div>
+                        <div class="mc-yellow"></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <h4 class="tx-heading">Recent Transactions</h4>
+                    <div class="tx-list">
+                      <div class="tx-item">
+                        <div class="tx-left">
+                          <div class="tx-icon">🍎</div>
+                          <div>
+                            <p class="tx-name">Apple Store</p>
+                            <p class="tx-cat">Electronics</p>
+                          </div>
+                        </div>
+                        <span class="tx-amt">$-999.00</span>
+                      </div>
+                      <div class="tx-item">
+                        <div class="tx-left">
+                          <div class="tx-icon">💰</div>
+                          <div>
+                            <p class="tx-name">Salary</p>
+                            <p class="tx-cat">Income</p>
+                          </div>
+                        </div>
+                        <span class="tx-amt tx-positive">+$5,200.00</span>
+                      </div>
+                      <div class="tx-item">
+                        <div class="tx-left">
+                          <div class="tx-icon">🎵</div>
+                          <div>
+                            <p class="tx-name">Spotify</p>
+                            <p class="tx-cat">Subscription</p>
+                          </div>
+                        </div>
+                        <span class="tx-amt">$-12.99</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Features 1 -->
+        <section id="features" class="features1-section">
+          <div class="container">
+            <div class="section-intro reveal">
+              <h2 class="section-title">More than just a simple credit card</h2>
+              <p class="section-subtitle">
+                We've redesigned banking from the ground up. Enjoy intelligent features that adapt to your lifestyle and help you grow your wealth effortlessly.
+              </p>
+            </div>
+
+            <div class="reveal" style="transition-delay:200ms">
+              <div class="wide-banner">
+                <div class="wide-banner-glow"></div>
+                <div class="wide-banner-copy">
+                  <h3 class="wide-banner-title">Unlimited Virtual Cards</h3>
+                  <p class="wide-banner-desc">
+                    Create unique card numbers for every subscription and online purchase. Stay protected and organize your spending.
+                  </p>
+                </div>
+                <div class="wide-banner-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&auto=format&fit=crop&q=60"
+                    alt="Card feature"
+                    class="wide-banner-img"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="features-3-grid">
+              <div class="feature-card reveal">
+                <div class="feature-icon-box">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+                </div>
+                <h4 class="feature-card-title">Global Spending</h4>
+                <p class="feature-card-desc">Pay in local currencies with zero hidden fees and real-time exchange rates.</p>
+              </div>
+
+              <div class="feature-card reveal" style="transition-delay:100ms">
+                <div class="feature-icon-box">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>
+                </div>
+                <h4 class="feature-card-title">Instant Transfers</h4>
+                <p class="feature-card-desc">Send money to friends and family globally in seconds, not days.</p>
+              </div>
+
+              <div class="feature-card reveal" style="transition-delay:200ms">
+                <div class="feature-icon-box">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                </div>
+                <h4 class="feature-card-title">Bank-level Security</h4>
+                <p class="feature-card-desc">Your funds are protected by industry-leading encryption and biometric locks.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Features 2 -->
+        <section class="features2-section">
+          <div class="container">
+            <div class="features2-grid">
+              <div class="features2-left reveal">
+                <h2 class="section-title" style="text-align:left">
+                  Explore finance solutions built for you
+                </h2>
+                <p class="section-subtitle" style="text-align:left;margin-bottom:2rem">
+                  Whether you're saving for a house, managing daily expenses, or investing for the future, we have the tools you need.
+                </p>
+                <button type="button" class="btn btn-primary btn-explore group">
+                  <span>Explore solutions</span>
+                  <span class="btn-explore-circle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                  </span>
+                </button>
+              </div>
+
+              <div class="features2-right">
+                <div class="solution-card reveal">
+                  <div class="solution-icon bg-blue-100 text-blue-600">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+                  </div>
+                  <h4 class="feature-card-title">Auto-Savings</h4>
+                  <p class="feature-card-desc">Round up your purchases and save the spare change automatically.</p>
+                </div>
+
+                <div class="solution-card reveal" style="transition-delay:100ms">
+                  <div class="solution-icon bg-purple-100 text-purple-600">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"></path></svg>
+                  </div>
+                  <h4 class="feature-card-title">Smart Analytics</h4>
+                  <p class="feature-card-desc">Get deep insights into your spending habits with AI-driven reports.</p>
+                </div>
+
+                <div class="solution-card reveal" style="transition-delay:200ms">
+                  <div class="solution-icon bg-green-100 text-green-600">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+                  </div>
+                  <h4 class="feature-card-title">Investment Hub</h4>
+                  <p class="feature-card-desc">Buy stocks and crypto directly from your primary bank account.</p>
+                </div>
+
+                <div class="solution-card reveal" style="transition-delay:300ms">
+                  <div class="solution-icon bg-orange-100 text-orange-600">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                  </div>
+                  <h4 class="feature-card-title">Shared Vaults</h4>
+                  <p class="feature-card-desc">Save collaboratively with partner or roommates in shared spaces.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- How It Works -->
+        <section id="how-it-works" class="how-section">
+          <div class="container">
+            <div class="how-card">
+              <div class="how-header">
+                <div class="reveal">
+                  <h2 class="section-title" style="text-align:left;margin-bottom:0">Have it your way</h2>
+                  <p class="how-subtitle">Customize your financial experience perfectly matched to your lifestyle.</p>
+                </div>
+                <div class="reveal" style="transition-delay:200ms">
+                  <button type="button" class="btn btn-primary btn-lg-pad">Open Account</button>
+                </div>
+              </div>
+
+              <div class="how-stage">
+                <div class="how-blob"></div>
+                <div class="how-stage-inner">
+                  <!-- Phone Mockup -->
+                  <div class="how-phone-col reveal" style="transition-delay:100ms">
+                    <div class="phone-frame">
+                      <div class="phone-notch"></div>
+                      <div class="phone-content">
+                        <div class="phone-total-card">
+                          <span class="phone-total-label">Total</span>
+                          <span class="phone-total-val">$12,450</span>
+                        </div>
+                        <div class="phone-skeleton-row"><div class="skel-dot"></div><div class="skel-lines"><div class="skel-line-1"></div><div class="skel-line-2"></div></div></div>
+                        <div class="phone-skeleton-row"><div class="skel-dot"></div><div class="skel-lines"><div class="skel-line-1"></div><div class="skel-line-2"></div></div></div>
+                        <div class="phone-skeleton-row"><div class="skel-dot"></div><div class="skel-lines"><div class="skel-line-1"></div><div class="skel-line-2"></div></div></div>
+                        <div class="phone-skeleton-row"><div class="skel-dot"></div><div class="skel-lines"><div class="skel-line-1"></div><div class="skel-line-2"></div></div></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Physical Cards -->
+                  <div class="how-cards-col reveal" style="transition-delay:300ms">
+                    <div class="cards-stack">
+                      <div class="phys-card phys-card-blue">
+                        <span class="phys-card-brand">FinNova</span>
+                        <div class="phys-card-bottom">
+                          <span class="phys-card-num">**** 5592</span>
+                          <div class="phys-card-chip"><div class="phys-card-chip-inner"></div></div>
+                        </div>
+                      </div>
+                      <div class="phys-card phys-card-red">
+                        <span class="phys-card-brand">FinNova Premium</span>
+                        <div class="phys-card-bottom">
+                          <span class="phys-card-num">**** 9042</span>
+                          <div class="phys-card-chip"><div class="phys-card-chip-inner"></div></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Lifestyle Image -->
+                  <div class="how-lifestyle-col reveal" style="transition-delay:500ms">
+                    <div class="lifestyle-img-wrap">
+                      <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=600&auto=format&fit=crop&q=60" alt="Lifestyle" class="cover-img" />
+                    </div>
+                    <div class="verified-toast">
+                      <div class="verified-check">✓</div>
+                      <div>
+                        <p class="verified-title">Account Verified</p>
+                        <p class="verified-sub">Ready to start spending</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- App UI Showcase -->
+        <section class="ui-showcase-section">
+          <div class="container">
+            <div class="section-intro reveal">
+              <h2 class="section-title">A beautiful interface</h2>
+              <p class="section-subtitle">
+                Track, manage, and grow your wealth with our award-winning mobile experience.
+              </p>
+            </div>
+
+            <div class="ui-strip-wrap">
+              <div class="ui-light-strip"></div>
+              <div class="ui-widgets-grid">
+                <!-- Spending Graph -->
+                <div class="ui-widget-card reveal">
+                  <h4 class="ui-widget-title">Spending Graph</h4>
+                  <div class="spending-top">
+                    <div>
+                      <span class="spending-label">This week</span>
+                      <div class="spending-val">$450.20</div>
+                    </div>
+                    <span class="spending-delta">-12%</span>
+                  </div>
+                  <div class="spending-bars">
+                    <div class="bar-col" style="height:40%"></div>
+                    <div class="bar-col" style="height:70%"></div>
+                    <div class="bar-col" style="height:45%"></div>
+                    <div class="bar-col" style="height:90%"></div>
+                    <div class="bar-col" style="height:65%"></div>
+                    <div class="bar-col" style="height:80%"></div>
+                    <div class="bar-col" style="height:50%"></div>
+                  </div>
+                </div>
+
+                <!-- Savings Goals -->
+                <div class="ui-widget-card reveal" style="transition-delay:100ms">
+                  <h4 class="ui-widget-title">Savings Goals</h4>
+                  <div class="goals-list">
+                    <div>
+                      <div class="goal-row">
+                        <span class="goal-name">New Laptop</span>
+                        <span class="goal-pct">75%</span>
+                      </div>
+                      <div class="goal-track"><div class="goal-fill bg-blue-500" style="width:75%"></div></div>
+                    </div>
+                    <div>
+                      <div class="goal-row">
+                        <span class="goal-name">Dream Vacation</span>
+                        <span class="goal-pct">40%</span>
+                      </div>
+                      <div class="goal-track"><div class="goal-fill bg-purple-500" style="width:40%"></div></div>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-goal">Add Goal</button>
+                  </div>
+                </div>
+
+                <!-- Quick Send -->
+                <div class="ui-widget-card reveal" style="transition-delay:200ms">
+                  <h4 class="ui-widget-title">Quick Send</h4>
+                  <div class="quick-send-avatars">
+                    <div class="qs-item"><div class="qs-circle">👨‍🦱</div><span class="qs-name">John</span></div>
+                    <div class="qs-item"><div class="qs-circle">👩</div><span class="qs-name">Sarah</span></div>
+                    <div class="qs-item"><div class="qs-circle">🧑‍🦰</div><span class="qs-name">John</span></div>
+                    <div class="qs-item"><div class="qs-circle">🧔</div><span class="qs-name">John</span></div>
+                    <div class="qs-item"><div class="qs-circle">➕</div><span class="qs-name">New</span></div>
+                  </div>
+                  <div class="quick-send-box">
+                    <span class="qs-amount">$150.00</span>
+                    <button type="button" class="qs-send-btn">Send</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MidPage CTA -->
+        <section class="mid-cta-section">
+          <div class="container">
+            <div class="mid-cta-banner reveal">
+              <div class="mid-cta-glows" aria-hidden="true">
+                <div class="glow-white"></div>
+                <div class="glow-red"></div>
+              </div>
+              <div class="mid-cta-copy">
+                <h2 class="mid-cta-title">Open an account with us today</h2>
+                <p class="mid-cta-desc">
+                  Join over 2 million customers achieving their financial goals faster with FinNova. Takes only 3 minutes.
+                </p>
+              </div>
+              <div class="mid-cta-actions">
+                <button type="button" class="btn btn-white btn-cta-pad">Open Account</button>
+                <button type="button" class="btn btn-outline-white btn-cta-pad">Talk to Sales</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Reviews -->
+        <section id="reviews" class="reviews-section">
+          <div class="container">
+            <div class="reviews-grid">
+              <div class="reviews-masonry">
+                <div class="reviews-col reviews-col-offset" id="reviews-col-1"></div>
+                <div class="reviews-col" id="reviews-col-2"></div>
+              </div>
+
+              <div class="reviews-sticky reveal">
+                <h2 class="section-title" style="text-align:left">What they say about us</h2>
+                <p class="section-subtitle" style="text-align:left;margin-bottom:2.5rem">
+                  Don't just take our word for it. Read how FinNova has transformed the financial lives of thousands of professionals worldwide.
+                </p>
+                <button type="button" class="btn btn-primary btn-lg-pad">Read all stories</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Resources -->
+        <section id="resources" class="resources-section">
+          <div class="container">
+            <div class="resources-header reveal">
+              <h2 class="section-title" style="text-align:left;margin-bottom:0">Resources</h2>
+              <p class="section-subtitle" style="text-align:left;margin-top:1rem">Grow your financial knowledge.</p>
+            </div>
+
+            <div class="resources-grid">
+              <div class="articles-col">
+                <a href="#resources" class="article-card reveal">
+                  <div class="article-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=400&q=80" alt="7 strategies to optimize your automated savings" class="cover-img" />
+                  </div>
+                  <div class="article-body">
+                    <span class="article-date">Oct 12, 2023</span>
+                    <h4 class="article-title">7 strategies to optimize your automated savings</h4>
+                    <span class="article-link">
+                      Read article
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                    </span>
+                  </div>
+                </a>
+
+                <a href="#resources" class="article-card reveal" style="transition-delay:100ms">
+                  <div class="article-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=400&q=80" alt="Understanding foreign exchange rates and avoiding fees" class="cover-img" />
+                  </div>
+                  <div class="article-body">
+                    <span class="article-date">Oct 05, 2023</span>
+                    <h4 class="article-title">Understanding foreign exchange rates and avoiding fees</h4>
+                    <span class="article-link">
+                      Read article
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                    </span>
+                  </div>
+                </a>
+              </div>
+
+              <div class="reveal" style="transition-delay:300ms">
+                <div class="newsletter-card">
+                  <div class="newsletter-glow"></div>
+                  <h3 class="newsletter-title">Subscribe to our newsletter</h3>
+                  <p class="newsletter-desc">
+                    Get weekly insights, market updates, and financial tips directly to your inbox.
+                  </p>
+                  <form id="newsletter-form" class="newsletter-form">
+                    <div class="newsletter-pill">
+                      <input type="email" placeholder="Enter your email address" aria-label="Email address" required class="newsletter-input" />
+                      <button type="submit" class="newsletter-submit" aria-label="Subscribe">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                      </button>
+                    </div>
+                    <p id="newsletter-msg" class="newsletter-msg hidden"></p>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-top">
+            <div class="footer-brand-col">
+              <div class="footer-logo-row">
+                <div class="footer-icon-box">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"></path></svg>
+                </div>
+                <span class="footer-brand-name">FinNova</span>
+              </div>
+              <p class="footer-brand-desc">
+                Banking without boundaries. Providing seamless global financial services for digital natives.
+              </p>
+            </div>
+
+            <div class="footer-cols" id="footer-cols"></div>
+          </div>
+
+          <div class="footer-bottom">
+            <p class="footer-copy">© 2026 FinNova Inc. All rights reserved.</p>
+            <div class="footer-socials">
+              <a href="#">Twitter</a>
+              <a href="#">LinkedIn</a>
+              <a href="#">Instagram</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FF7A00'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='800' font-size='34'%3EA%3C/text%3E%3C/svg%3E" />
+    <title>AlexDesign — UI/UX Designer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="site-wrapper">
+      <!-- Header -->
+      <header id="site-header" class="site-header">
+        <div class="container-custom header-inner">
+          <a href="#home" class="brand-logo">
+            AlexDesign<span class="brand-dot"></span>
+          </a>
+
+          <nav class="desktop-nav" aria-label="Primary Navigation">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#portfolio" class="nav-link">Portfolio</a>
+            <a href="#blog" class="nav-link">Blog</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </nav>
+
+          <div class="desktop-cta">
+            <a href="#contact" class="btn-pill btn-orange">Contact Us</a>
+          </div>
+
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            class="mobile-toggle-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg id="menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="12" y2="12"></line>
+              <line x1="4" x2="20" y1="6" y2="6"></line>
+              <line x1="4" x2="20" y1="18" y2="18"></line>
+            </svg>
+            <svg id="menu-icon-close" class="hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <nav id="mobile-nav" class="mobile-nav hidden" aria-label="Mobile Navigation">
+          <a href="#home" class="mobile-nav-link">Home</a>
+          <a href="#about" class="mobile-nav-link">About</a>
+          <a href="#services" class="mobile-nav-link">Services</a>
+          <a href="#portfolio" class="mobile-nav-link">Portfolio</a>
+          <a href="#blog" class="mobile-nav-link">Blog</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+          <a href="#contact" class="mobile-nav-cta">Contact Us</a>
+        </nav>
+      </header>
+
+      <main>
+        <!-- Hero -->
+        <section id="home" class="hero-section">
+          <div class="container-custom">
+            <div class="hero-grid">
+              <div class="hero-content reveal">
+                <h1 class="hero-title">
+                  Hi 👋 I'm Alex,<br />
+                  Solving
+                  <span class="highlight-wrap">
+                    modern problems
+                    <svg class="highlight-wave" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">
+                      <path d="M0 5 Q 50 15 100 5 L 100 10 L 0 10 Z" fill="currentColor"></path>
+                    </svg>
+                  </span><br />
+                  through design
+                </h1>
+                <p class="hero-subtitle">
+                  I'm a passionate UI/UX Designer dedicated to creating intuitive, accessible, and beautiful digital experiences that connect people with products.
+                </p>
+                <div class="hero-socials">
+                  <a href="#" class="social-square" aria-label="Facebook">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                  </a>
+                  <a href="#" class="social-square" aria-label="Twitter">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
+                  </a>
+                  <a href="#" class="social-square" aria-label="Instagram">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="hero-visual-col reveal">
+                <div class="hero-visual-wrap">
+                  <div class="hero-arch-box">
+                    <div class="hero-arch-bg"></div>
+                    <div class="hero-arch-img-wrap">
+                      <img
+                        src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=800"
+                        alt="Alex Portrait"
+                        class="cover-img"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="floating-badge badge-figma" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"></path><path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"></path><path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"></path><path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"></path><path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"></path></svg>
+                  </div>
+                  <div class="floating-badge badge-pentool" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"></path><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"></path><path d="m2.3 2.3 7.286 7.286"></path><circle cx="11" cy="11" r="2"></circle></svg>
+                  </div>
+                  <div class="floating-badge badge-layout" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section-padding bg-white">
+          <div class="container-custom">
+            <div class="about-grid">
+              <div class="about-img-col reveal">
+                <div class="about-arch-box">
+                  <div class="about-arch-bg"></div>
+                  <div class="about-arch-img-wrap">
+                    <img
+                      src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800"
+                      alt="Alex drinking coffee"
+                      class="cover-img"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="about-content-col reveal">
+                <span class="section-eyebrow">About Me</span>
+                <h2 class="section-heading-lg">
+                  I design that help user <br />more easily to use
+                </h2>
+                <p class="about-lead">
+                  Through research and strategic logic, I help brands create beautiful and functional digital products. My goal is to build interfaces that feel so natural, the user forgets they're even looking at a screen.
+                </p>
+                <p class="about-lead mb-8">
+                  I have a strong foundation in modern user-centric methodologies and enjoy collaborating with teams to bring ideas from concept to a polished final product.
+                </p>
+
+                <div class="stats-grid">
+                  <div class="stat-item">
+                    <span class="stat-value">8+</span>
+                    <span class="stat-label">Completed projects</span>
+                  </div>
+                  <div class="stat-item">
+                    <span class="stat-value">7+</span>
+                    <span class="stat-label">Happy customers</span>
+                  </div>
+                  <div class="stat-item">
+                    <span class="stat-value">5+</span>
+                    <span class="stat-label">Years experience</span>
+                  </div>
+                </div>
+
+                <button type="button" id="download-cv-btn" class="btn-cv">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+                  Download My CV
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section-padding bg-offwhite">
+          <div class="container-custom">
+            <div class="section-center-header">
+              <span class="section-eyebrow">What I Do</span>
+              <h2 class="section-heading-xl">My Services</h2>
+            </div>
+
+            <div class="services-grid">
+              <div class="service-card reveal">
+                <div class="service-icon-box">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>
+                </div>
+                <h3 class="service-title">Web Design</h3>
+                <p class="service-desc">Creating beautiful, responsive websites that convert and engage visitors effectively.</p>
+              </div>
+
+              <div class="service-card reveal">
+                <div class="service-icon-box">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+                </div>
+                <h3 class="service-title">App Development</h3>
+                <p class="service-desc">Designing intuitive mobile experiences for iOS and Android platforms.</p>
+              </div>
+
+              <div class="service-card reveal">
+                <div class="service-icon-box">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path></svg>
+                </div>
+                <h3 class="service-title">Graphic Design</h3>
+                <p class="service-desc">Crafting unique brand identities, logos, and visual assets for your business.</p>
+              </div>
+
+              <div class="service-card reveal">
+                <div class="service-icon-box">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+                </div>
+                <h3 class="service-title">SEO &amp; Marketing</h3>
+                <p class="service-desc">Optimizing products for search engines to drive organic growth and visibility.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Experience & Skills -->
+        <section id="experience" class="section-padding bg-white">
+          <div class="container-custom">
+            <div class="experience-grid">
+              <!-- Skills -->
+              <div class="reveal">
+                <h2 class="section-heading-md">My Skills</h2>
+                <div class="skills-grid" id="skills-grid"></div>
+              </div>
+
+              <!-- Resume Timeline -->
+              <div class="reveal">
+                <div class="resume-header">
+                  <h2 class="section-heading-md" style="margin-bottom:0">Resume</h2>
+                  <div class="tab-switcher" role="tablist" aria-label="Resume sections">
+                    <button type="button" class="tab-btn is-active" data-tab="experience" role="tab" aria-selected="true">Experience</button>
+                    <button type="button" class="tab-btn" data-tab="education" role="tab" aria-selected="false">Education</button>
+                  </div>
+                </div>
+
+                <div class="timeline-list" id="timeline-list"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Portfolio -->
+        <section id="portfolio" class="section-padding bg-cream">
+          <div class="container-custom">
+            <div class="section-center-header">
+              <span class="section-eyebrow">Portfolio</span>
+              <h2 class="section-heading-xl" style="margin-bottom:2rem">Some Recent Work</h2>
+              <div class="filter-pills" id="portfolio-filters">
+                <button type="button" class="filter-pill is-active" data-filter="All">All</button>
+                <button type="button" class="filter-pill" data-filter="UI/UX Design">UI/UX Design</button>
+                <button type="button" class="filter-pill" data-filter="Web Design">Web Design</button>
+                <button type="button" class="filter-pill" data-filter="Branding">Branding</button>
+              </div>
+            </div>
+
+            <div class="portfolio-grid" id="portfolio-grid"></div>
+
+            <div class="portfolio-footer-cta">
+              <button type="button" id="view-all-projects-btn" class="btn-outline-orange">
+                View All Projects
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="testimonials-section">
+          <div class="container-custom">
+            <div class="testimonial-box">
+              <div class="testimonial-grid">
+                <div class="testimonial-img-col">
+                  <div class="testimonial-img-wrap reveal">
+                    <img
+                      src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200"
+                      alt="Sarah Johnson"
+                      class="cover-img"
+                    />
+                  </div>
+                </div>
+
+                <div class="testimonial-content-col">
+                  <span class="section-eyebrow">Testimonial</span>
+                  <h2 class="testimonial-heading">My Customer Say</h2>
+
+                  <div class="testimonial-avatars">
+                    <button type="button" class="avatar-btn is-active" aria-label="Sarah Johnson">
+                      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200" alt="Sarah Johnson" class="cover-img" />
+                    </button>
+                    <button type="button" class="avatar-btn" aria-label="Michael Chen">
+                      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200" alt="Michael Chen" class="cover-img" />
+                    </button>
+                    <button type="button" class="avatar-btn" aria-label="Emily Davis">
+                      <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=200" alt="Emily Davis" class="cover-img" />
+                    </button>
+                  </div>
+
+                  <div class="quote-wrap">
+                    <svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+                    <p class="quote-text">
+                      "Alex completely transformed our product's user experience. Their attention to detail and ability to understand our users' needs resulted in a 40% increase in user retention. Highly recommended!"
+                    </p>
+                    <div>
+                      <h4 class="quote-author">Sarah Johnson</h4>
+                      <p class="quote-role">CEO, TechStart</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Logos -->
+        <section class="logos-section">
+          <div class="container-custom">
+            <div class="logos-row">
+              <div class="logo-item reveal">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="4"></circle><line x1="21.17" x2="12" y1="8" y2="8"></line><line x1="3.95" x2="8.54" y1="6.06" y2="14"></line><line x1="10.88" x2="15.46" y1="21.94" y2="14"></line></svg>
+                <span class="logo-name">Acme Corp</span>
+              </div>
+              <div class="logo-item reveal">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path></svg>
+                <span class="logo-name">Polymath</span>
+              </div>
+              <div class="logo-item reveal">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="3" height="8" x="13" y="2" rx="1.5"></rect><path d="M19 8.5V10h1.5A1.5 1.5 0 1 0 19 8.5"></path><rect width="3" height="8" x="8" y="14" rx="1.5"></rect><path d="M5 15.5V14H3.5A1.5 1.5 0 1 0 5 15.5"></path><rect width="8" height="3" x="14" y="13" rx="1.5"></rect><path d="M15.5 19H14v1.5a1.5 1.5 0 1 0 1.5-1.5"></path><rect width="8" height="3" x="2" y="8" rx="1.5"></rect><path d="M8.5 5H10V3.5A1.5 1.5 0 1 0 8.5 5"></path></svg>
+                <span class="logo-name">BetaWorks</span>
+              </div>
+              <div class="logo-item reveal">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                <span class="logo-name">TechHub</span>
+              </div>
+              <div class="logo-item reveal">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"></path><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"></path><path d="m2.3 2.3 7.286 7.286"></path><circle cx="11" cy="11" r="2"></circle></svg>
+                <span class="logo-name">StudioNeo</span>
+              </div>
+              <div class="logo-item reveal">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg>
+                <span class="logo-name">GridLock</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Blog -->
+        <section id="blog" class="section-padding bg-cream">
+          <div class="container-custom">
+            <div class="section-center-header">
+              <span class="section-eyebrow">Insights</span>
+              <h2 class="section-heading-xl">My Recent Blog</h2>
+            </div>
+
+            <div class="blog-grid" id="blog-grid"></div>
+          </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section-padding bg-white">
+          <div class="container-custom">
+            <div class="contact-grid">
+              <div class="contact-info-col reveal">
+                <span class="section-eyebrow">Contact</span>
+                <h2 class="section-heading-xl" style="margin-bottom:2rem">
+                  Need help? <br />Get in touch now!
+                </h2>
+                <p class="contact-lead">
+                  Have a project in mind or just want to say hi? Feel free to reach out. I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.
+                </p>
+
+                <div class="contact-items">
+                  <div class="contact-info-item">
+                    <div class="contact-icon-circle">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    </div>
+                    <div>
+                      <span class="contact-item-label">Have a question?</span>
+                      <a href="tel:+1234567890" class="contact-item-value">+1 (234) 567 890</a>
+                    </div>
+                  </div>
+
+                  <div class="contact-info-item">
+                    <div class="contact-icon-circle">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                    </div>
+                    <div>
+                      <span class="contact-item-label">Send me an email</span>
+                      <a href="mailto:hello@alexdesign.com" class="contact-item-value">hello@alexdesign.com</a>
+                    </div>
+                  </div>
+
+                  <div class="contact-info-item">
+                    <div class="contact-icon-circle">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    </div>
+                    <div>
+                      <span class="contact-item-label">Current Location</span>
+                      <span class="contact-item-value">San Francisco, CA</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-form-col reveal">
+                <div class="contact-form-card">
+                  <form id="contact-form" class="contact-form">
+                    <div class="form-row-2">
+                      <div>
+                        <label for="name" class="form-label">First Name</label>
+                        <input type="text" id="name" placeholder="John" class="form-input" />
+                      </div>
+                      <div>
+                        <label for="lastname" class="form-label">Last Name</label>
+                        <input type="text" id="lastname" placeholder="Doe" class="form-input" />
+                      </div>
+                    </div>
+
+                    <div class="form-row-2">
+                      <div>
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" placeholder="john@example.com" class="form-input" />
+                      </div>
+                      <div>
+                        <label for="phone" class="form-label">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="(123) 456 - 7890" class="form-input" />
+                      </div>
+                    </div>
+
+                    <div>
+                      <label for="message" class="form-label">Your Message</label>
+                      <textarea id="message" rows="5" placeholder="Tell me about your project..." class="form-input form-textarea"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg>
+                      Send Message
+                    </button>
+                    <p id="contact-feedback" class="form-feedback hidden"></p>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="container-custom">
+          <div class="footer-grid">
+            <div>
+              <a href="#home" class="footer-logo">
+                AlexDesign<span class="footer-dot"></span>
+              </a>
+              <p class="footer-desc">
+                Creating digital experiences that matter. UI/UX Designer dedicated to building intuitive and beautiful products.
+              </p>
+              <div class="footer-socials">
+                <a href="#" class="footer-social-circle" aria-label="Facebook">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                </a>
+                <a href="#" class="footer-social-circle" aria-label="Twitter">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
+                </a>
+                <a href="#" class="footer-social-circle" aria-label="Instagram">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                </a>
+                <a href="#" class="footer-social-circle" aria-label="LinkedIn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="footer-heading">Quick Links</h4>
+              <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#blog">Blog Posts</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="footer-heading">Services</h4>
+              <ul class="footer-links">
+                <li><a href="#services">Web Design</a></li>
+                <li><a href="#services">App Development</a></li>
+                <li><a href="#services">UI/UX Design</a></li>
+                <li><a href="#services">Graphic Design</a></li>
+                <li><a href="#services">Branding Identity</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="footer-cta-title">Let's Make<br />Consultation With Us!</h4>
+              <p class="footer-newsletter-sub">Subscribe to receive design tips and updates.</p>
+              <form id="newsletter-form" class="newsletter-form">
+                <input type="email" placeholder="Enter email address" class="newsletter-input" />
+                <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>&copy; <span id="footer-year"></span> AlexDesign. All rights reserved.</p>
+            <div class="footer-legal">
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Service</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
